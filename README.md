@@ -15,6 +15,8 @@ Este é um espaço para divulgação de nossas vagas para desenvolvedores via _i
 
 > As submissões devem ser feitas em https://github.com/3Tecnos-Development/vagas/issues
 
+Você também pode [pesquisar e filtrar as vagas deste repositório no openings.dev](https://openings.dev/communities/3Tecnos-Development/vagas). Cada resultado leva à issue original, com os detalhes atualizados e as instruções para candidatura.
+
 ## Desafio - 01 - A data limite para submeter a uma vaga é 01/10/2020 ou até atingir 50 submissões.
 
 ### Stack
